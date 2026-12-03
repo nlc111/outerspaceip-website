@@ -114,6 +114,15 @@
     border-color: var(--accent-dark);
   }
   .nav a.cta.active { color: #fff; }
+  .nav a.cta-ghost {
+    color: #fff;
+    background: #1a2236;
+    border: 1px solid #2a3550;
+    padding: 9px 16px;
+    border-radius: 9px;
+    transition: background .15s, border-color .15s;
+  }
+  .nav a.cta-ghost:hover { background: #222d45; border-color: #39405a; }
 
   /* hamburger - hidden on desktop */
   .hamburger {
@@ -167,7 +176,7 @@
     }
     .nav a:hover { background: #14182a; }
     .nav a.active { background: #14182a; }
-    .nav a.cta { text-align: center; margin-top: 4px; }
+    .nav a.cta, .nav a.cta-ghost { text-align: center; margin-top: 4px; }
   }
 
   /* ---------- hero ---------- */
@@ -337,6 +346,7 @@
         <a href="articles.html">Articles</a>
         <a href="about.html">About</a>
         <a href="contact.html" class="active" aria-current="page">Contact</a>
+                <a href="https://search.outerspaceip.com/intake/" class="cta-ghost">Free patent search</a>
                 <a href="https://cal.com/nathan-davis-lroryp/20min" class="cta" target="_blank" rel="noopener">Book a consult</a>
       </nav>
     </div>
